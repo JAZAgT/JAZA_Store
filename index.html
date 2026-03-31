@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>JAZA Store | Equipamiento Gamer Premium</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="JAZA Store — Tu tienda gamer premium. Teclados, audífonos, mouse, webcams y más. Compra por WhatsApp.">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Anton&display=swap">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+</head>
+<body>
+    <div class="particles-bg" id="particles"></div>
+
+    <!-- Top Nav -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-light d-none d-lg-block" id="templatemo_nav_top">
+        <div class="container text-light">
+            <div class="w-100 d-flex justify-content-between">
+                <div>
+                    <i class="fa fa-envelope mx-2 text-jaza-cyan"></i><a class="navbar-sm-brand text-light text-decoration-none" href="mailto:soporte@jazastore.com">soporte@jazastore.com</a>
+                    <i class="fa fa-phone mx-2 text-jaza-magenta"></i><a class="navbar-sm-brand text-light text-decoration-none" href="tel:+51956796625">+51 956796625</a>
+                </div>
+                <div>
+                    <a class="text-light" href="#"><i class="fab fa-facebook-f fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="#"><i class="fab fa-instagram fa-sm fa-fw me-2"></i></a>
+                    <a class="text-light" href="#"><i class="fab fa-tiktok fa-sm fa-fw"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow" id="mainNav">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand logo h1 align-self-center my-2" href="index.html"><img src="assets/img/logo-jaza.jpg" alt="JAZA Store Logo"></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#templatemo_main_nav"><span class="fa fa-bars text-jaza-cyan fa-lg"></span></button>
+            <div class="align-self-center collapse navbar-collapse flex-fill d-lg-flex justify-content-lg-between" id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item"><a class="nav-link active-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="shop.html">Catálogo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="navbar align-self-center d-flex">
+                    <a class="nav-icon position-relative text-decoration-none text-jaza-cyan" href="#" data-bs-toggle="modal" data-bs-target="#cartModal">
+                        <i class="fa fa-fw fa-shopping-cart fa-lg mr-1"></i>
+                        <span id="nav-cart-count" class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-danger text-light">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══ HERO FULLSCREEN CAROUSEL — fade in/out ═══ -->
+    <section class="hero-carousel" id="heroCarousel">
+        <div class="hero-slides">
+            <!-- Slide 1 -->
+            <div class="hero-slide active" data-index="0">
+                <img src="./assets/img/hero_bg.png" class="hero-slide-img" alt="JAZA Setup Gaming">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-scanlines"></div>
+                <div class="container hero-slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7">
+                            <span class="hero-badge">🔥 NUEVA TEMPORADA 2026</span>
+                            <h1 class="hero-title">
+                                EQUÍPATE<br>CON <span class="highlight-cyan">JAZA</span><br><span class="highlight-magenta">STORE</span>
+                            </h1>
+                            <p class="hero-description">Periféricos de élite diseñados para quienes no se conforman con lo ordinario. Tu ventaja competitiva empieza aquí.</p>
+                            <div class="d-flex gap-3 flex-wrap">
+                                <a href="shop.html" class="btn btn-jaza btn-lg px-5">Ver Catálogo</a>
+                                <a href="#productos" class="btn btn-jaza-outline btn-lg px-4">Destacados ↓</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide" data-index="1">
+                <img src="./assets/img/hero_slide2.png" class="hero-slide-img" alt="Gaming Setup Premium">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-scanlines"></div>
+                <div class="container hero-slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7">
+                            <span class="hero-badge">⚡ SETUP COMPLETO</span>
+                            <h1 class="hero-title">
+                                TU <span class="highlight-cyan">SETUP</span><br>DE <span class="highlight-magenta">ENSUEÑO</span>
+                            </h1>
+                            <p class="hero-description">Desde el teclado hasta los audífonos. Arma tu estación de juego con los mejores periféricos del mercado.</p>
+                            <div class="d-flex gap-3 flex-wrap">
+                                <a href="shop.html" class="btn btn-jaza btn-lg px-5">Explorar</a>
+                                <a href="https://wa.me/51956796625" target="_blank" class="btn btn-whatsapp btn-lg px-4"><i class="fab fa-whatsapp me-2"></i>Asesoría</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="hero-slide" data-index="2">
+                <img src="./assets/img/hero_slide3.png" class="hero-slide-img" alt="Periféricos Premium">
+                <div class="hero-slide-overlay"></div>
+                <div class="hero-scanlines"></div>
+                <div class="container hero-slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7">
+                            <span class="hero-badge">🎮 PERIFÉRICOS PRO</span>
+                            <h1 class="hero-title">
+                                DOMINA<br><span class="highlight-cyan">CADA</span><br><span class="highlight-magenta">PARTIDA</span>
+                            </h1>
+                            <p class="hero-description">Precisión, velocidad y estilo. Nuestros periféricos están diseñados para el gaming competitivo de alto nivel.</p>
+                            <div class="d-flex gap-3 flex-wrap">
+                                <a href="shop.html" class="btn btn-jaza btn-lg px-5">Ver Todo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Carousel Controls -->
+        <div class="hero-carousel-controls">
+            <button class="hero-carousel-btn hero-prev" id="heroPrev"><i class="fa fa-chevron-left"></i></button>
+            <button class="hero-carousel-btn hero-next" id="heroNext"><i class="fa fa-chevron-right"></i></button>
+        </div>
+        <!-- Carousel Indicators -->
+        <div class="hero-carousel-indicators" id="heroIndicators">
+            <span class="hero-indicator active" data-slide="0"></span>
+            <span class="hero-indicator" data-slide="1"></span>
+            <span class="hero-indicator" data-slide="2"></span>
+        </div>
+        <!-- Stats bar at bottom -->
+        <div class="hero-stats-bar">
+            <div class="container">
+                <div class="hero-stats">
+                    <div class="hero-stat"><span class="hero-stat-number">500+</span><span class="hero-stat-label">Productos</span></div>
+                    <div class="hero-stat"><span class="hero-stat-number">2K+</span><span class="hero-stat-label">Clientes</span></div>
+                    <div class="hero-stat"><span class="hero-stat-number">⭐ 4.9</span><span class="hero-stat-label">Rating</span></div>
+                    <div class="hero-stat"><span class="hero-stat-number">24h</span><span class="hero-stat-label">Soporte</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Strip -->
+    <div class="marquee-strip">
+        <span>⚡ ENVÍO GRATIS EN PEDIDOS +$100 &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🎮 NUEVA COLECCIÓN 2026 &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🔥 OFERTAS FLASH ACTIVAS &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🛡️ GARANTÍA OFICIAL &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; ⚡ ENVÍO GRATIS EN PEDIDOS +$100 &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🎮 NUEVA COLECCIÓN 2026 &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🔥 OFERTAS FLASH ACTIVAS &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; 🛡️ GARANTÍA OFICIAL &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+    </div>
+
+    <!-- ═══ CATEGORIES ═══ -->
+    <section class="container py-5 mt-3">
+        <div class="row text-center">
+            <div class="col-lg-6 m-auto fade-in-element">
+                <h1 class="section-title text-glow-magenta" style="font-family:'Anton',sans-serif; letter-spacing:4px;">CATEGORÍAS</h1>
+                <p class="section-subtitle mt-4">Elige tu arma para la batalla.</p>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-6 col-md-4 col-lg-2 fade-in-element text-center" style="transition-delay:0.05s">
+                <a href="shop.html"><img src="./assets/img/prod_teclado.png" class="rounded-circle category-img img-fluid" style="width:130px;height:130px;"></a>
+                <h6 class="category-name mt-3" style="font-size:0.8rem;">Teclados</h6>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2 fade-in-element text-center" style="transition-delay:0.1s">
+                <a href="shop.html"><img src="./assets/img/prod_headset.png" class="rounded-circle category-img img-fluid" style="width:130px;height:130px;"></a>
+                <h6 class="category-name mt-3" style="font-size:0.8rem;">Audio</h6>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2 fade-in-element text-center" style="transition-delay:0.15s">
+                <a href="shop.html"><img src="./assets/img/prod_mouse.png" class="rounded-circle category-img img-fluid" style="width:130px;height:130px;"></a>
+                <h6 class="category-name mt-3" style="font-size:0.8rem;">Mouse</h6>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2 fade-in-element text-center" style="transition-delay:0.2s">
+                <a href="shop.html"><img src="./assets/img/prod_mousepad.png" class="rounded-circle category-img img-fluid" style="width:130px;height:130px;"></a>
+                <h6 class="category-name mt-3" style="font-size:0.8rem;">Pads</h6>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2 fade-in-element text-center" style="transition-delay:0.25s">
+                <a href="shop.html"><img src="./assets/img/prod_controller.png" class="rounded-circle category-img img-fluid" style="width:130px;height:130px;"></a>
+                <h6 class="category-name mt-3" style="font-size:0.8rem;">Controllers</h6>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2 fade-in-element text-center" style="transition-delay:0.3s">
+                <a href="shop.html"><img src="./assets/img/prod_webcam.png" class="rounded-circle category-img img-fluid" style="width:130px;height:130px;"></a>
+                <h6 class="category-name mt-3" style="font-size:0.8rem;">Streaming</h6>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ═══ SCROLL ASSEMBLY — Lifestyle Showcase ═══ -->
+    <section class="py-5" style="background:var(--darker-bg);">
+        <div class="container py-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto fade-in-element">
+                    <h1 class="section-title text-glow-cyan" style="font-family:'Anton',sans-serif; letter-spacing:4px;">EXPERIENCIA GAMER</h1>
+                    <p class="section-subtitle mt-4">Así se ve y se siente usar JAZA</p>
+                </div>
+            </div>
+            <!-- Assembly Showcase 1 -->
+            <div class="row align-items-center mt-5">
+                <div class="col-lg-6 mb-4">
+                    <div class="scroll-assembly" data-assembly="true">
+                        <img src="./assets/img/lifestyle_headset.png" alt="Gamer usando headset JAZA" class="img-fluid rounded-3 assembly-img">
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="fade-in-element">
+                        <span class="hero-badge">🎧 AUDIO INMERSIVO</span>
+                        <h2 class="mt-3" style="font-family:'Anton',sans-serif; font-size:2.8rem; color:#fff; letter-spacing:3px;">SONIDO QUE<br>TE ENVUELVE</h2>
+                        <p class="text-jaza-silver mt-3" style="font-size:1.05rem; line-height:1.8;">Nuestros audífonos JAZA 7.1 Surround te transportan directamente al campo de batalla. Cada paso enemigo, cada disparo, cada detalle — lo escuchas antes de que pase.</p>
+                        <a href="shop.html" class="btn btn-jaza mt-3 px-4">Ver Audífonos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Assembly Showcase 2 -->
+            <div class="row align-items-center mt-5 flex-lg-row-reverse">
+                <div class="col-lg-6 mb-4">
+                    <div class="scroll-assembly" data-assembly="true">
+                        <img src="./assets/img/lifestyle_keyboard.png" alt="Manos en teclado mecánico" class="img-fluid rounded-3 assembly-img">
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="fade-in-element">
+                        <span class="hero-badge" style="background:var(--jaza-cyan); color:#000;">⌨️ PRECISIÓN MECÁNICA</span>
+                        <h2 class="mt-3" style="font-family:'Anton',sans-serif; font-size:2.8rem; color:#fff; letter-spacing:3px;">CADA TECLA<br>CUENTA</h2>
+                        <p class="text-jaza-silver mt-3" style="font-size:1.05rem; line-height:1.8;">Switches mecánicos premium con respuesta instantánea. RGB per-key personalizable. Hot-swap para que elijas tu sensación perfecta.</p>
+                        <a href="shop.html" class="btn btn-jaza mt-3 px-4">Ver Teclados</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Assembly Showcase 3 -->
+            <div class="row align-items-center mt-5">
+                <div class="col-lg-6 mb-4">
+                    <div class="scroll-assembly" data-assembly="true">
+                        <img src="./assets/img/lifestyle_mouse.png" alt="Mano en gaming mouse" class="img-fluid rounded-3 assembly-img">
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="fade-in-element">
+                        <span class="hero-badge">🖱️ CONTROL ABSOLUTO</span>
+                        <h2 class="mt-3" style="font-family:'Anton',sans-serif; font-size:2.8rem; color:#fff; letter-spacing:3px;">PRECISIÓN<br>MILIMÉTRICA</h2>
+                        <p class="text-jaza-silver mt-3" style="font-size:1.05rem; line-height:1.8;">26,000 DPI de resolución. 58 gramos de puro control. El JAZA Viper te da la ventaja que necesitas en cada headshot.</p>
+                        <a href="shop.html" class="btn btn-jaza mt-3 px-4">Ver Mice</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ═══ FEATURED PRODUCTS ═══ -->
+    <section class="py-5" id="productos">
+        <div class="container py-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto fade-in-element">
+                    <h1 class="section-title text-glow-cyan" style="font-family:'Anton',sans-serif; letter-spacing:4px;">LO MÁS VENDIDO</h1>
+                    <p class="section-subtitle mt-4">Seleccionado por gamers reales.</p>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.05s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Top 1</span><img src="./assets/img/prod_teclado.png" class="card-img-top" alt="Teclado"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$115</span></div>
+                            <h2 class="product-name">Teclado Pro TKL</h2>
+                            <p class="product-desc">Switches Red · RGB</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p1','Teclado Pro TKL',115,'./assets/img/prod_teclado.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.1s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Pro</span><img src="./assets/img/prod_mouse.png" class="card-img-top" alt="Mouse"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$72</span></div>
+                            <h2 class="product-name">JAZA Viper 26K</h2>
+                            <p class="product-desc">26K DPI · Ultraligero</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p4','JAZA Viper 26K',72,'./assets/img/prod_mouse.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.15s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Streamer</span><img src="./assets/img/prod_webcam.png" class="card-img-top" alt="Webcam"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$95</span></div>
+                            <h2 class="product-name">JAZA Cam 4K</h2>
+                            <p class="product-desc">4K 60fps · Ring light</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p6','JAZA Cam 4K',95,'./assets/img/prod_webcam.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.2s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Gamer</span><img src="./assets/img/prod_headset.png" class="card-img-top" alt="Headset"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star text-muted"></i></div><span class="product-price">$85</span></div>
+                            <h2 class="product-name">Headset 7.1</h2>
+                            <p class="product-desc">Surround · Wireless</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p2','Headset 7.1',85,'./assets/img/prod_headset.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ═══ LIFESTYLE GALLERY — Fade In/Out Showcase ═══ -->
+    <section class="py-5" style="background:var(--darker-bg);">
+        <div class="container py-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto fade-in-element">
+                    <h1 class="section-title text-glow-magenta" style="font-family:'Anton',sans-serif; letter-spacing:4px;">LIFESTYLE GAMER</h1>
+                    <p class="section-subtitle mt-4">Así vive la comunidad JAZA.</p>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="lifestyle-card fade-in-element">
+                        <img src="./assets/img/lifestyle_streamer.png" alt="Streamer con JAZA" class="lifestyle-img">
+                        <div class="lifestyle-overlay">
+                            <span class="lifestyle-tag">📹 STREAMING PRO</span>
+                            <h3 class="lifestyle-title">Setup de Streamer</h3>
+                            <p class="lifestyle-desc">Equipamiento completo para tu canal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="lifestyle-card fade-in-element" style="transition-delay:0.1s">
+                        <img src="./assets/img/lifestyle_controller.png" alt="Gamer con control" class="lifestyle-img">
+                        <div class="lifestyle-overlay">
+                            <span class="lifestyle-tag">🎮 GAMING</span>
+                            <h3 class="lifestyle-title">Control Total</h3>
+                            <p class="lifestyle-desc">Precisión en cada movimiento</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12 col-lg-4 mb-4">
+                    <div class="lifestyle-card fade-in-element" style="transition-delay:0.2s">
+                        <img src="./assets/img/lifestyle_headset.png" alt="Gamer con headset" class="lifestyle-img">
+                        <div class="lifestyle-overlay">
+                            <span class="lifestyle-tag">🎧 AUDIO</span>
+                            <h3 class="lifestyle-title">Inmersión Total</h3>
+                            <p class="lifestyle-desc">Sonido envolvente 7.1</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ═══ MORE PRODUCTS ═══ -->
+    <section class="py-5" id="masproductos">
+        <div class="container py-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto fade-in-element">
+                    <h1 class="section-title text-glow-cyan" style="font-family:'Anton',sans-serif; letter-spacing:4px;">MÁS PRODUCTOS</h1>
+                    <p class="section-subtitle mt-4">Expande tu arsenal gamer.</p>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.05s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Nuevo</span><img src="./assets/img/prod_monitor.png" class="card-img-top" alt="Monitor Gaming"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$349</span></div>
+                            <h2 class="product-name">Monitor 27&quot; 165Hz</h2>
+                            <p class="product-desc">IPS · 1ms · FreeSync</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p13','Monitor 27 Pulgadas 165Hz',349,'./assets/img/prod_monitor.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.1s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Premium</span><img src="./assets/img/prod_chair.png" class="card-img-top" alt="Silla Gaming"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$265</span></div>
+                            <h2 class="product-name">JAZA Throne Pro</h2>
+                            <p class="product-desc">Ergonómica · 4D Arms</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p14','JAZA Throne Pro',265,'./assets/img/prod_chair.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.15s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Hot</span><img src="./assets/img/prod_controller.png" class="card-img-top" alt="Controller"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star text-muted"></i></div><span class="product-price">$68</span></div>
+                            <h2 class="product-name">Controller Pro</h2>
+                            <p class="product-desc">Wireless · Hall Effect</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p5','Controller Pro',68,'./assets/img/prod_controller.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.2s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">XL</span><img src="./assets/img/prod_mousepad.png" class="card-img-top" alt="Mousepad"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$35</span></div>
+                            <h2 class="product-name">Surface XL RGB</h2>
+                            <p class="product-desc">Speed · Bordes LED</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p3','Surface XL RGB',35,'./assets/img/prod_mousepad.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Row 2 -->
+            <div class="row mt-2">
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.05s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><img src="./assets/img/prod_teclado.png" class="card-img-top" alt="Teclado 65%" style="filter:hue-rotate(30deg) brightness(1.1);"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$89</span></div>
+                            <h2 class="product-name">JAZA Keys 65%</h2>
+                            <p class="product-desc">Compacto · Bluetooth</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p7','JAZA Keys 65%',89,'./assets/img/prod_teclado.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.1s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><span class="card-badge">Nuevo</span><img src="./assets/img/prod_headset.png" class="card-img-top" alt="Earbuds" style="filter:hue-rotate(120deg) saturate(1.3);"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$49</span></div>
+                            <h2 class="product-name">JAZA Buds Pro</h2>
+                            <p class="product-desc">ANC · Baja latencia</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p12','JAZA Buds Pro',49,'./assets/img/prod_headset.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.15s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><img src="./assets/img/prod_mouse.png" class="card-img-top" alt="Mouse Ergo" style="filter:hue-rotate(45deg);"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><span class="product-price">$55</span></div>
+                            <h2 class="product-name">Ergo Wireless</h2>
+                            <p class="product-desc">Ergonómico · 80h bat</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p10','Ergo Wireless',55,'./assets/img/prod_mouse.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 mb-4 fade-in-element" style="transition-delay:0.2s">
+                    <div class="card h-100">
+                        <div class="card-img-wrap"><img src="./assets/img/prod_headset.png" class="card-img-top" alt="Micro Stream" style="filter:hue-rotate(60deg);"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-1"><div class="star-rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star text-muted"></i></div><span class="product-price">$65</span></div>
+                            <h2 class="product-name">Micro Stream USB</h2>
+                            <p class="product-desc">Condensador · Brazo</p>
+                            <button class="btn btn-jaza w-100 mt-2" onclick="addToCart('p9','Micro Stream USB',65,'./assets/img/prod_headset.png')"><i class="fa fa-cart-plus me-1"></i>Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 fade-in-element">
+                <a href="shop.html" class="btn btn-jaza-outline btn-lg px-5">Ver Todo el Catálogo →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PARALLAX BANNER ═══ -->
+    <section class="parallax-banner" style="background-image: url('./assets/img/lifestyle_keyboard.png');">
+        <div class="parallax-content fade-in-element">
+            <h2 class="font-anton text-white" style="font-size:3.5rem; letter-spacing:5px;">¿LISTO PARA EL<br>SIGUIENTE NIVEL?</h2>
+            <p class="text-jaza-silver mt-3 mb-4" style="font-size:1.1rem;">Haz tu pedido directamente por WhatsApp.</p>
+            <a href="https://wa.me/51956796625?text=%F0%9F%8E%AE%20%C2%A1Hola%20JAZA%20Store!%20Quiero%20info." class="btn btn-whatsapp btn-lg px-5" target="_blank"><i class="fab fa-whatsapp me-2"></i>WhatsApp Directo</a>
+        </div>
+    </section>
+
+    <!-- Floating Cart -->
+    <div id="cart-floating" class="cart-floating" data-bs-toggle="modal" data-bs-target="#cartModal"><i class="fa fa-shopping-cart fa-2x text-jaza-cyan"></i><span id="cart-count" class="badge">0</span></div>
+    <!-- Cart Modal -->
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header"><h5 class="modal-title text-jaza-cyan fw-bold" style="font-family:'Orbitron',sans-serif;"><i class="fa fa-shopping-bag me-2"></i>Tu Carrito</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+                <div class="modal-body p-4" id="cart-items-container"><p class="text-center text-muted">El carrito está vacío 🛒</p></div>
+                <div class="modal-footer d-flex justify-content-between"><h4 class="text-jaza-magenta m-0" style="font-family:'Orbitron',sans-serif;">Total: <span id="cart-total">$0.00</span></h4><button type="button" class="btn btn-whatsapp px-4 py-2" onclick="sendToWhatsApp()"><i class="fab fa-whatsapp fa-lg me-2"></i>Completar Pedido</button></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="tempaltemo_footer">
+        <div class="container pb-5 pt-5">
+            <div class="row text-light">
+                <div class="col-md-4 pt-4"><img src="assets/img/logo-jaza.jpg" alt="JAZA" style="height:60px;margin-bottom:1rem;"><p class="text-jaza-silver mt-2" style="font-size:0.9rem;">Tu tienda gamer premium en Perú. Periféricos de élite.</p>
+                    <ul class="list-inline mt-3"><li class="list-inline-item"><a class="text-jaza-cyan" href="#"><i class="fab fa-facebook-f"></i></a></li><li class="list-inline-item"><a class="text-jaza-magenta" href="#"><i class="fab fa-instagram"></i></a></li><li class="list-inline-item"><a class="text-jaza-cyan" href="#"><i class="fab fa-tiktok"></i></a></li></ul>
+                </div>
+                <div class="col-md-4 pt-4"><h6 class="text-jaza-cyan mb-3" style="font-family:'Orbitron',sans-serif;letter-spacing:2px;">PRODUCTOS</h6>
+                    <ul class="list-unstyled footer-link-list"><li><a class="text-decoration-none" href="shop.html">Teclados</a></li><li><a class="text-decoration-none" href="shop.html">Audio</a></li><li><a class="text-decoration-none" href="shop.html">Mouse</a></li><li><a class="text-decoration-none" href="shop.html">Streaming</a></li></ul>
+                </div>
+                <div class="col-md-4 pt-4"><h6 class="text-jaza-cyan mb-3" style="font-family:'Orbitron',sans-serif;letter-spacing:2px;">CONTACTO</h6>
+                    <ul class="list-unstyled footer-link-list"><li><i class="fa fa-phone text-jaza-magenta me-2"></i><a class="text-decoration-none" href="tel:+51956796625">+51 956796625</a></li><li><i class="fab fa-whatsapp text-jaza-magenta me-2"></i><a class="text-decoration-none" href="https://wa.me/51956796625" target="_blank">WhatsApp</a></li><li><i class="fa fa-envelope text-jaza-magenta me-2"></i><a class="text-decoration-none" href="mailto:soporte@jazastore.com">soporte@jazastore.com</a></li></ul>
+                </div>
+            </div>
+        </div>
+        <div class="w-100 py-3" style="background:var(--darker-bg);"><div class="container"><p class="text-center mb-0" style="color:#30363d;font-size:0.85rem;">© 2026 JAZA Store · Hecho con 💜 para Gamers</p></div></div>
+    </footer>
+
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script>
+    // ═══ HERO CAROUSEL — Fade In/Out ═══
+    (function() {
+        const slides = document.querySelectorAll('.hero-slide');
+        const indicators = document.querySelectorAll('.hero-indicator');
+        let current = 0;
+        let autoTimer;
+        const INTERVAL = 6000;
+
+        function goToSlide(idx) {
+            slides[current].classList.remove('active');
+            indicators[current].classList.remove('active');
+            current = (idx + slides.length) % slides.length;
+            slides[current].classList.add('active');
+            indicators[current].classList.add('active');
+            resetTimer();
+        }
+
+        function resetTimer() {
+            clearInterval(autoTimer);
+            autoTimer = setInterval(() => goToSlide(current + 1), INTERVAL);
+        }
+
+        document.getElementById('heroNext').addEventListener('click', () => goToSlide(current + 1));
+        document.getElementById('heroPrev').addEventListener('click', () => goToSlide(current - 1));
+        indicators.forEach(ind => {
+            ind.addEventListener('click', () => goToSlide(+ind.dataset.slide));
+        });
+
+        resetTimer();
+    })();
+
+    // ═══ FADE-IN ON SCROLL ═══
+    const fadeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.fade-in-element').forEach(el => fadeObserver.observe(el));
+
+    // ═══ SCROLL ASSEMBLY ANIMATION ═══
+    // Images start "disassembled" (split into pieces) and assemble as you scroll down
+    function initScrollAssembly() {
+        const assemblyElements = document.querySelectorAll('.scroll-assembly');
+
+        assemblyElements.forEach(el => {
+            const img = el.querySelector('.assembly-img');
+            if (!img) return;
+
+            // Create assembly container
+            const container = document.createElement('div');
+            container.classList.add('assembly-container');
+            container.style.position = 'relative';
+            container.style.overflow = 'hidden';
+            container.style.borderRadius = '12px';
+
+            // Create grid pieces overlay
+            const gridOverlay = document.createElement('div');
+            gridOverlay.classList.add('assembly-grid');
+            gridOverlay.style.cssText = 'position:absolute;inset:0;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:0;pointer-events:none;';
+
+            for (let i = 0; i < 12; i++) {
+                const piece = document.createElement('div');
+                piece.classList.add('assembly-piece');
+                piece.style.cssText = `
+                    background: var(--dark-bg);
+                    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+                    transition-delay: ${(i * 0.05)}s;
+                    opacity: 1;
+                    transform: scale(1.1) rotate(${(Math.random() - 0.5) * 10}deg);
+                `;
+                gridOverlay.appendChild(piece);
+            }
+
+            img.parentNode.replaceChild(container, img);
+            container.appendChild(img);
+            container.appendChild(gridOverlay);
+
+            // Glow border
+            const glowBorder = document.createElement('div');
+            glowBorder.style.cssText = 'position:absolute;inset:0;border-radius:12px;border:2px solid transparent;z-index:3;transition:border-color 0.6s ease;pointer-events:none;';
+            container.appendChild(glowBorder);
+            el._glowBorder = glowBorder;
+            el._gridOverlay = gridOverlay;
+        });
+
+        // Scroll handler
+        function updateAssembly() {
+            assemblyElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const vh = window.innerHeight;
+                // Start assembling when element is 80% from top, fully assembled at 30%
+                let progress = 1 - Math.max(0, Math.min(1, (rect.top - vh * 0.3) / (vh * 0.5)));
+                progress = Math.max(0, Math.min(1, progress));
+
+                const pieces = el.querySelectorAll('.assembly-piece');
+                pieces.forEach((piece, i) => {
+                    const pieceProgress = Math.max(0, Math.min(1, (progress - i * 0.03) / 0.64));
+                    piece.style.opacity = 1 - pieceProgress;
+                    piece.style.transform = `scale(${1.1 - pieceProgress * 0.1}) rotate(${(1 - pieceProgress) * ((i % 2 === 0 ? 1 : -1) * 5)}deg)`;
+                });
+
+                // Glow border appears when assembled
+                if (el._glowBorder) {
+                    el._glowBorder.style.borderColor = progress > 0.8 ? 'var(--jaza-cyan)' : 'transparent';
+                    el._glowBorder.style.boxShadow = progress > 0.8 ? '0 0 30px rgba(34,211,214,0.2), inset 0 0 30px rgba(34,211,214,0.05)' : 'none';
+                }
+
+                // Scale image subtly
+                const img = el.querySelector('.assembly-img');
+                if (img) {
+                    img.style.transform = `scale(${1 + (1 - progress) * 0.08})`;
+                    img.style.filter = `brightness(${0.5 + progress * 0.5}) saturate(${0.3 + progress * 0.7})`;
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateAssembly, { passive: true });
+        updateAssembly();
+    }
+
+    // Initialize after images load
+    window.addEventListener('load', initScrollAssembly);
+
+    // ═══ NAVBAR SCROLL ═══
+    window.addEventListener('scroll', function() {
+        const n = document.getElementById('mainNav');
+        if (window.scrollY > 50) n.classList.add('scrolled');
+        else n.classList.remove('scrolled');
+    });
+
+    // ═══ PARTICLES ═══
+    (function() {
+        const c = document.getElementById('particles');
+        if (!c) return;
+        for (let i = 0; i < 30; i++) {
+            const p = document.createElement('div');
+            p.classList.add('particle');
+            p.style.left = Math.random() * 100 + '%';
+            p.style.animationDelay = Math.random() * 8 + 's';
+            p.style.animationDuration = (8 + Math.random() * 8) + 's';
+            c.appendChild(p);
+        }
+    })();
+    </script>
+</body>
+</html>
